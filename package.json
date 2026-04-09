@@ -1,0 +1,29 @@
+{
+  "name": "desgn",
+  "version": "1.0.0",
+  "description": "Generate a comprehensive design.md (full design system) for any website",
+  "type": "module",
+  "bin": {
+    "desgn": "./cli.js"
+  },
+  "main": "cli.js",
+  "scripts": {
+    "start": "mkdir -p .tmp && TMPDIR=$(pwd)/.tmp PUPPETEER_CACHE_DIR=$(pwd)/.cache node cli.js",
+    "dev": "mkdir -p .tmp && TMPDIR=$(pwd)/.tmp PUPPETEER_CACHE_DIR=$(pwd)/.cache node cli.js"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "css",
+    "scraper",
+    "markdown"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.0",
+    "puppeteer": "^24.40.0",
+    "puppeteer-core": "^23.5.0"
+  }
+}
